@@ -1,4 +1,4 @@
-# The-Generalized-Riemann-Hypothesis-for-Dirichlet-L-Functions
+# On-a-complete-written-proof-of-the-Generalized-Riemann-Hypothesis-for-Dirichlet-L-Functions
 In this paper, we show that every nontrivial zero of any Dirichlet L-function has real
 part 1/2. The proof follows Sernau’s shorter arrangement of the Alpöge construction. We
 provide a complete written account of the proof, relying solely on results from the existing
